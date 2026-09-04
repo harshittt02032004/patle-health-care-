@@ -20,7 +20,7 @@ export const DOCTOR = {
   phoneRaw: "+917614018137",
   altPhone: "+91 74151 67448",
   altPhoneRaw: "+917415167448",
-  whatsappNumber: "919303944402",
+  whatsappNumber: "917415167448",
   email: "patlehealthcare@gmail.com",
   registration: "MP Medical Council — Reg. No. 4172",
   registrationShort: "MPMC Reg. No. 4172",
